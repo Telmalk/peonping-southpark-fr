@@ -1,0 +1,93 @@
+{
+  "cesp_version": "1.0",
+  "name": "southpark-fr",
+  "display_name": "South Park Fr",
+  "version": "1.0.0",
+  "description": "Sons issus de la boîte à South Park (VF Game One)",
+  "author": {
+    "name": "Clément",
+    "github": "Telmalk"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "fr",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/bonjourlesenfants.mp3", "label": "Bonjour les enfants !", "sha256": "c01a83e004eaecd8e041a3b1239ede8ee829d7b50c5ad8d137a2ee83b818345d" },
+        { "file": "sounds/howdy.mp3", "label": "Howdy ho!", "sha256": "1cc90e7d1fa8b75ded031aba4136cc56b64aa15ea9a5fe0a5480ebf66f8f88b0" },
+        { "file": "sounds/leprofchaos.mp3", "label": "Le Professeur Chaos", "sha256": "1294ad9e626b2543853b24399d769e3264e6e46755849371542ab247dac3f952" },
+        { "file": "sounds/combatdinfirme.mp3", "label": "Combat d'infirme", "sha256": "02bf1f8e7875654019b9d3faa2f08916ba2a92c1b82c65ba26e2b5f63f380416" },
+        { "file": "sounds/longzgeg.mp3", "label": "Long zgeg", "sha256": "9878e4d2dd691a68c0d0809c671e8237d6f71cc881b84173ebf546cdad850eaa" }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        { "file": "sounds/mvoyez.mp3", "label": "M'voyez", "sha256": "68b1ee8858a09372b63ccbb2197b5ded9414d7edc50f9d36516dd1b8286da0c2" },
+        { "file": "sounds/ilfautqueje.mp3", "label": "Il faut que je...", "sha256": "8bbfaf4c04fb71dfe21141efba8476be1bc4664feaf506c22b348090177610f6" },
+        { "file": "sounds/ilfautvraimentque.mp3", "label": "Il faut vraiment que...", "sha256": "e8a88f24dca1a20a992f5e0aefbe70cea223426ee638c6c2863a0cc37d174c3f" },
+        { "file": "sounds/jedevrais.mp3", "label": "Je devrais...", "sha256": "fdaade366166ff7736e5e3617b0b6f980c7aadf4d5b5ac1e617a6548bcf04dd1" },
+        { "file": "sounds/jmeleferais.mp3", "label": "J'me le ferais", "sha256": "b7310e450437d214311cec2d161bf0d77d508aa8151342f05849756d3b26db51" },
+        { "file": "sounds/disabill.mp3", "label": "Dis-a Bill", "sha256": "aea8d1541101d8b1a042f78a2324458424d655d9284d07b8e9da15c3bbe83616" },
+        { "file": "sounds/chassersans.mp3", "label": "Chasser sans...", "sha256": "30d30b0d0cc245ba2d553de328658f743c5a6474ab1cd48e3b61f87437ca4a0e" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/baleze.mp3", "label": "Balèze !", "sha256": "29e5f8fcec73ec89b927a7342e320de7b7874a1a1f228e04ee7f260d715f1417" },
+        { "file": "sounds/louloulou.mp3", "label": "Lou lou lou ♪", "sha256": "d137d426eece71f2d0161973baf5fc7f762d8d5c2cafca97361dc24b2642f90e" },
+        { "file": "sounds/louloulou2.mp3", "label": "Lou lou lou 2 ♪", "sha256": "f4f78daf7b3d5c6a52bf5a9505a6440c1b7b87196a8cf58adf314b60810b2eee" },
+        { "file": "sounds/mecha.mp3", "label": "Mécha", "sha256": "424969fc791c233df6b589a6e42db704a81eee3d275799c307e5d93c324fca24" },
+        { "file": "sounds/lechat.mp3", "label": "Le chat", "sha256": "bd57590a19ff126823b7f8e816d378dc795e7d750ee808561d8dd5bfa92f1db7" },
+        { "file": "sounds/aijeete.mp3", "label": "Ai-je été...", "sha256": "dcdc38058da2dd5b077888c69e35b61a4150f0168c854d6eb93043e2bc8deeff" },
+        { "file": "sounds/jevouslatte.mp3", "label": "Je vous latte", "sha256": "f3ed2bbf7b3e30e280eb7e9c157f7d55f38a316b7ed0abc369b90a098212a7d6" },
+        { "file": "sounds/quelleincroyablemerde.mp3", "label": "Quelle incroyable merde", "sha256": "06f153b4c31e8218f15190d7dc81a0056ccc86805fb93b6c6a973161a5a266dc" },
+        { "file": "sounds/jevousemmerde.mp3", "label": "Je vous emmerde", "sha256": "385258d0c93ddf9791afedcbc598235f3ef81a26f81f82cafb28a1a5ccbbb13c" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/cestnul.mp3", "label": "C'est nul", "sha256": "c0a6ab64f166e6242164ea8ccfd94d3f15b839eb5b13d9c2fe16c5156928067e" },
+        { "file": "sounds/putaindenomdedieu.mp3", "label": "Putain de nom de dieu", "sha256": "5a21cea92380f0fd555fea8d050b36dc595dd5737121a37c87c7ee3fd2067abf" },
+        { "file": "sounds/especedenfoire.mp3", "label": "Espèce d'enfoiré", "sha256": "91ced041162fc473fcc59d51e69144d1e33adbab6da27eadabd4666d7048088c" },
+        { "file": "sounds/ilsonttue.mp3", "label": "Ils ont tué Kenny !", "sha256": "6d730e3e88603c9c26f9e1a6faf519e34eaa0d51be52dbc3425271a2bf315605" },
+        { "file": "sounds/putaindehippie.mp3", "label": "Putain de hippie", "sha256": "3f5ec782968b14383e5660de9e1964defcde560f12aeba9c0dd94ab6638a4b09" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/alerte.mp3", "label": "Alerte", "sha256": "d524677dbb7524358ae381a4862fad9a88fe2be52182b0cc26b992fced484820" },
+        { "file": "sounds/respectemonautorite.mp3", "label": "Respecte mon autorité !", "sha256": "f82e2e06a850b00891a2bc8380105406af900caa66cc1ccd9f278a31c87ac37f" },
+        { "file": "sounds/cavousdirait.mp3", "label": "Ça vous dirait ?", "sha256": "590a8709d644a355c01a10c43d6476ebbdbe703ad14066619950cfe08106891e" },
+        { "file": "sounds/vousavezvu.mp3", "label": "Vous avez vu ?", "sha256": "05d6e5f84d7cc67a25f9129d8970f0580cf6160ed8d32d859b953b98bb56d720" },
+        { "file": "sounds/sedroguer.mp3", "label": "Se droguer", "sha256": "aebe7e87d06611923e56d66d881a38dccc6bc4b60c2114e1eaa4e5c04acc9aeb" },
+        { "file": "sounds/cametroulecul.mp3", "label": "Ça me troue le cul", "sha256": "0feb2053465a5465838b097ce10c49f27c8a4679b5ad8809abe7e01a417d216b" }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        { "file": "sounds/putaincacraint.mp3", "label": "Putain ça craint", "sha256": "bcd4ebf3f498456c9f0f38ff228af788d82e34bf436abeefef859d4a123fc1b7" },
+        { "file": "sounds/javaisjamais.mp3", "label": "J'avais jamais...", "sha256": "8f6aabd3341852f4430ee2c7962890519d05dc2f4fa3d152483e21fbd8d563fd" },
+        { "file": "sounds/retournedans.mp3", "label": "Retourne dans...", "sha256": "33af38f1d4662c60460c7ef400d158d2f9a02e845bed49932766534efb4c890f" },
+        { "file": "sounds/leshipppies.mp3", "label": "Les hippies", "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880" }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        { "file": "sounds/fermetagueule.mp3", "label": "Ferme ta gueule", "sha256": "8b16cd6911debed01a9c52acb00a14aa1e65c3edabaa5d9bfe97ee7cf3528d20" },
+        { "file": "sounds/jevousemmerde.mp3", "label": "Je vous emmerde", "sha256": "385258d0c93ddf9791afedcbc598235f3ef81a26f81f82cafb28a1a5ccbbb13c" },
+        { "file": "sounds/jevouslatte.mp3", "label": "Je vous latte", "sha256": "f3ed2bbf7b3e30e280eb7e9c157f7d55f38a316b7ed0abc369b90a098212a7d6" },
+        { "file": "sounds/vousmebroyez.mp3", "label": "Vous me broyez", "sha256": "04f4fc0e1e63d7a132ebe06d0ac5ad8f14e0c32284e34ff8f8c51e778e51a50b" },
+        { "file": "sounds/coupdepelle.mp3", "label": "Coup de pelle", "sha256": "d345361f300972c7641f197189981fc7194c27b666bda38f3d900c647be64a04" },
+        { "file": "sounds/nanlechat.mp3", "label": "Nan le chat !", "sha256": "318f04206c58b5e771e73f617e4e16d0c47002c3ab06c4e2c8543f5c2e3997ff" },
+        { "file": "sounds/tufaisdesmomes.mp3", "label": "Tu fais des mômes", "sha256": "ee59a8d360ea6c71bb568fa5ec87c08ab9d3b44cb080552d15130d529210757f" },
+        { "file": "sounds/testropgrosse.mp3", "label": "T'es trop grosse", "sha256": "79cda7f9db621c72793ff09610d3cc03783216d92bedc862e1f828a3daa7cf71" }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        { "file": "sounds/jesuispasgros.mp3", "label": "Je suis pas gros !", "sha256": "ac6c369ce831997503b275420deb62e1a318d6e82025eaef589f9cc2840db493" },
+        { "file": "sounds/jesuispasgros2.mp3", "label": "Je suis pas gros 2 !", "sha256": "a51a433b317a7348af1a135c6228c41e16ebd4e7fb3b84e79a05db00d878b3f2" }
+      ]
+    }
+  }
+}
