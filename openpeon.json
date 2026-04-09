@@ -5,8 +5,8 @@
   "version": "1.0.0",
   "description": "Sons issus de la boîte à South Park (VF Game One)",
   "author": {
-    "name": "Clément",
-    "github": "Telmalk"
+    "name": "ToXinE",
+    "github": "ToXinE"
   },
   "license": "CC-BY-NC-4.0",
   "language": "fr",
@@ -67,8 +67,7 @@
       "sounds": [
         { "file": "sounds/putaincacraint.mp3", "label": "Putain ça craint", "sha256": "bcd4ebf3f498456c9f0f38ff228af788d82e34bf436abeefef859d4a123fc1b7" },
         { "file": "sounds/javaisjamais.mp3", "label": "J'avais jamais...", "sha256": "8f6aabd3341852f4430ee2c7962890519d05dc2f4fa3d152483e21fbd8d563fd" },
-        { "file": "sounds/retournedans.mp3", "label": "Retourne dans...", "sha256": "33af38f1d4662c60460c7ef400d158d2f9a02e845bed49932766534efb4c890f" },
-        { "file": "sounds/leshipppies.mp3", "label": "Les hippies", "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880" }
+        { "file": "sounds/retournedans.mp3", "label": "Retourne dans...", "sha256": "33af38f1d4662c60460c7ef400d158d2f9a02e845bed49932766534efb4c890f" }
       ]
     },
     "user.spam": {
